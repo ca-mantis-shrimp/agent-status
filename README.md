@@ -1,5 +1,8 @@
 # agent-status
 
+**Retired 2026-12-10.** Terminals now show agent state through Program Status (OSC 7501), which the harnesses
+send themselves; see DECISIONS.md 5.
+
 Which agent sessions on this machine are working, and which are waiting on you.
 
 Status is a directory of small records. **Adapters**, one per harness, write them. **Readers** (a list, a

@@ -21,3 +21,12 @@ the nearest standard vocabulary. Using its names costs nothing and keeps a later
 A session waiting on you shows quietly in a reader; no reader sends a notification, bell or sound, not even for
 `input-required`. Engaging with a session is a decision you make by looking, and toggling a view is enough. Be
 disciplined about notifications.
+
+## 5. Retired in favour of Program Status, OSC 7501 (2026-12-10, Darrion)
+
+Rex implements the published [Program Status](https://www.superlogical.com/rex/docs/build/program-status)
+protocol, and Claude Code and pi send it themselves, so a terminal shows each agent's state without a record
+directory, adapters or a reader. Measured 2026-12-09 by the philosopher: Rex saw every session agent-status saw,
+with more detail. Darrion: "better to rely on open standards than little hacks around claude". The adapters were
+unlinked and the nvim sidebar removed (chezmoi 587acde); the repository stays as history. Any terminal that
+implements OSC 7501 can replace Rex. agent-sandbox's own `agent-status` command is a different tool and stays.
